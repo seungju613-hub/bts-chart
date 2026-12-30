@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 00:39",
+  "lastUpdated": "2026-12-31 06:44",
   "artist": "BTS (방탄소년단)",
   "songs": [
     {
@@ -13,8 +13,8 @@
           "representative": "TOP100",
           "charts": {
             "TOP100": {
-              "rank": 58,
-              "change": "NEW"
+              "rank": 92,
+              "change": -34
             },
             "HOT100": {
               "rank": "-",
@@ -22,11 +22,11 @@
             },
             "일간": {
               "rank": 91,
-              "change": "NEW"
+              "change": 0
             },
             "주간": {
               "rank": 100,
-              "change": "NEW"
+              "change": 0
             }
           },
           "chartMeta": {
